@@ -1,0 +1,3 @@
+vite
+install tailwind css
+for icon https://lucide.dev/ install
