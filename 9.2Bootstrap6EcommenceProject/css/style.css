@@ -1,0 +1,653 @@
+@font-face {
+    font-family: "Oswald";
+    src: url("../fonts/Oswald/Oswald-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Playfair";
+    src: url("../fonts/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf");
+}
+
+*{
+    font-family: "Oswald";
+}
+
+/* Bootstrap 6 defaults to color-scheme: light dark (follows OS).
+   The Bootstrap 5 project always renders light - force light so colors match. */
+html:root {
+    color-scheme: light;
+    --bs-shadow-strength: 1;
+}
+/* start nav */
+.logo_img{
+    width: 150px;
+}
+.nav_item:hover{
+    color:#dc3545 !important;
+}
+
+.cart_noti{
+    position: relative;
+    top: -15px;
+    left: -10px;
+}
+.active{
+    color:#dc3545 !important;
+}
+/* end nav */
+
+/* start carousel */
+.carousel-img {
+  height: 65vh;
+  object-fit: cover;
+  filter: brightness(70%);    /* dark overlay */
+}
+
+/* v6 dropped .carousel-caption entirely - restore v5 rules */
+.carousel-item {
+  position: relative;
+}
+
+.carousel-caption {
+  position: absolute;
+  right: 15%;
+  left: 15%;
+  bottom: 1.25rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  color: #fff;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* v5 .display-5 was fluid: calc(1.425rem + 2.1vw), line-height 1.2.
+   v6 has no .display-* classes, so restore the exact v5 size on the hero heading. */
+.carousel-caption h2 {
+  font-size: calc(1.425rem + 2.1vw);
+  line-height: 1.2;
+}
+
+/* v6 overlay controls sit at the bottom bar; restore v5 full-height side controls */
+.carousel-overlay-controls {
+  inset: 0;
+  padding: 0;
+  pointer-events: none;
+}
+.carousel-overlay-controls > * {
+  width: 15%;
+  height: 100%;
+  margin: 0;
+  aspect-ratio: auto;
+  justify-content: center;
+  pointer-events: auto;
+  color: #fff;
+  opacity: .5;
+  background-color: transparent;
+  transition: opacity .15s ease;
+}
+.carousel-overlay-controls > *:hover {
+  color: #fff;
+  opacity: .9;
+  background-color: transparent;
+}
+/* end carousel */
+
+/* start service */
+.service_card .icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.service_card:hover {
+  transform: translateY(-10px);
+  transition-duration: .3s;
+}
+/* end service */
+
+/* Start Promotion */
+
+.section-title .fg-danger {
+    color: #dc3545 !important;
+}
+
+.title-underline {
+    width: 80px;
+    height: 4px;
+    background-color: #dc3545;
+    border-radius: 2px;
+}
+.promotion-card {
+    border: none;
+    transition: all 0.3s ease-in-out;
+    border-radius: 15px;
+}
+
+.promotion-card:hover {
+    transform: translateY(-6px);
+}
+
+.btn-fav {
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 6px 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #dc3545;
+}
+
+/* End Promotion */
+
+/* start category */
+.category-line {
+  width: 100px;
+  height: 3px;
+  background-color: #dc3545;
+  border-radius: 5px;
+}
+
+.category_card {
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+.category-content {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  color: #fff;
+}
+.category_card:hover {
+  transform: translateY(-6px);
+}
+
+
+.category_card:hover .category-img {
+  filter: brightness(65%);
+  transform: scale(1.05);
+  transition: all 0.6s ease;
+}
+
+/* end category */
+
+/* start blog */
+
+.blog_card:hover img {
+  transform: scale(1.1);
+}
+.blog-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+.blog-img-wrapper img {
+  transition: transform 0.5s ease;
+}
+
+.blog-date {
+  bottom: -10px;
+  left: 20px;
+  background-color: #dc3545;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.blog-date span {
+  display: block;
+  padding-bottom: 5px;
+
+}
+
+.blog-date small {
+  padding-bottom: 5px;
+  display: block;
+}
+/* end blog */
+
+
+
+/* Start Partner */
+
+.slick-slide {
+    margin: 0px 20px;
+}
+
+.slick-slide img {
+    width: 100%;
+}
+
+.slick-slider
+{
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+            user-select: none;
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -ms-touch-action: pan-y;
+        touch-action: pan-y;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.slick-list
+{
+    position: relative;
+    display: block;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+.slick-list:focus
+{
+    outline: none;
+}
+.slick-list.dragging
+{
+    cursor: pointer;
+    cursor: hand;
+}
+
+.slick-slider .slick-track,
+.slick-slider .slick-list
+{
+    -webkit-transform: translate3d(0, 0, 0);
+       -moz-transform: translate3d(0, 0, 0);
+        -ms-transform: translate3d(0, 0, 0);
+         -o-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+}
+
+.slick-track
+{
+    position: relative;
+    top: 0;
+    left: 0;
+    display: block;
+}
+.slick-track:before,
+.slick-track:after
+{
+    display: table;
+    content: '';
+}
+.slick-track:after
+{
+    clear: both;
+}
+.slick-loading .slick-track
+{
+    visibility: hidden;
+}
+
+.slick-slide
+{
+    display: none;
+    float: left;
+    height: 100%;
+    min-height: 1px;
+}
+[dir='rtl'] .slick-slide
+{
+    float: right;
+}
+.slick-slide img
+{
+    display: block;
+}
+.slick-slide.slick-loading img
+{
+    display: none;
+}
+.slick-slide.dragging img
+{
+    pointer-events: none;
+}
+.slick-initialized .slick-slide
+{
+    display: block;
+}
+.slick-loading .slick-slide
+{
+    visibility: hidden;
+}
+.slick-vertical .slick-slide
+{
+    display: block;
+    height: auto;
+    border: 1px solid transparent;
+}
+.slick-arrow.slick-hidden {
+    display: none;
+}
+
+/* end partner */
+
+
+/* start footer */
+.footer {
+  background-color: #111;
+  font-size: 0.95rem;
+}
+
+.footer .footer-link {
+  color: #bbb;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+
+.footer .footer-link:hover {
+  color: #dc3545; /* red accent */
+}
+
+.footer .social-icons a {
+  transition: all 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+  color: #dc3545;
+  transform: translateY(-3px);
+}
+
+.footer hr {
+  opacity: 0.2;
+}
+
+/* end footer */
+
+
+
+/* start product detail */
+
+.color-btn.active {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+.size-btn.active {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: #fff !important;
+}
+
+.thumb-img:hover {
+    transform: scale(1.05);
+    transition: 0.2s ease-in-out;
+}
+
+
+/* end product detial */
+
+
+/* v6 dropped .card-title / .card-text:last-child spacing - restore v5 rules */
+.card-title {
+    margin-bottom: 0.5rem;
+}
+.card-text:last-child {
+    margin-bottom: 0;
+}
+
+/* v6 table cells read --bs-table-bg but bg-1 only sets --bs-bg */
+thead.bg-1 {
+    --bs-table-bg: var(--bs-bg-1);
+}
+
+
+/* ============================================================
+   Bootstrap 5 -> Bootstrap 6 visual parity overrides.
+   style.css loads BEFORE bootstrap.min.css, so:
+   - these unlayered rules beat all of Bootstrap 6's layered
+     (component/utility) rules regardless of specificity;
+   - html:root (0,1,1) beats Bootstrap 6's unlayered :root (0,1,0).
+   Only custom properties are set where a utility could also
+   apply, so utilities (rounded-*, fg-*, bg-*, ...) still win.
+   ============================================================ */
+
+html:root {
+    /* ---- Bootstrap 5 color palette ---- */
+    --bs-blue-500: #0d6efd;
+    --bs-danger-base: #dc3545;
+    --bs-danger-fg: #dc3545;
+    --bs-danger-bg: #dc3545;
+    --bs-danger-border: #dc3545;
+    --bs-success-base: #198754;
+    --bs-success-fg: #198754;
+    --bs-success-bg: #198754;
+    --bs-success-border: #198754;
+    --bs-warning-base: #ffc107;
+    --bs-warning-fg: #ffc107;
+    --bs-warning-bg: #ffc107;
+    --bs-warning-border: #ffc107;
+    /* v5 .text-muted is rgba(33,37,41,.75), NOT #6c757d
+       (buttons get #6c757d from .theme-secondary below) */
+    --bs-secondary-fg: rgba(33, 37, 41, 0.75);
+    --bs-secondary-border: #6c757d;
+    --bs-inverse-base: #212529;
+    --bs-inverse-fg: #212529;
+    --bs-inverse-bg: #212529;
+    --bs-inverse-border: #212529;
+    --bs-fg-body: #212529;
+    --bs-heading-color: #212529;
+    --bs-bg-1: #f8f9fa;
+    --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+
+    /* ---- Bootstrap 5 sizing tokens ---- */
+    --bs-heading-margin-bottom: 0.5rem;
+    --bs-nav-link-padding-y: 0.5rem;
+    --bs-btn-input-min-height: 0;
+    --bs-btn-input-sm-min-height: 0;
+    --bs-btn-input-sm-padding-x: 0.5rem;
+    --bs-btn-input-sm-border-radius: 0.25rem;
+    --bs-btn-input-lg-min-height: 0;
+    --bs-btn-input-lg-font-size: 1.25rem;
+    --bs-btn-input-lg-line-height: 1.5;
+    --bs-btn-input-lg-border-radius: 0.5rem;
+
+    /* ---- Bootstrap 5 shadows ---- */
+    --bs-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --bs-box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+}
+
+/* ---- headings: v5 fluid scale (v6 uses fixed fs-* steps) ---- */
+h1 {
+    font-size: calc(1.375rem + 1.5vw);
+}
+h2 {
+    font-size: calc(1.325rem + 0.9vw);
+}
+h3 {
+    font-size: calc(1.3rem + 0.6vw);
+}
+h4 {
+    font-size: calc(1.275rem + 0.3vw);
+}
+h5 {
+    font-size: 1.25rem;
+}
+h6 {
+    font-size: 1rem;
+}
+
+/* ---- v5 fs-5 / fs-2 rendered exactly (v6 clamp() differs) ---- */
+.fs-lg {
+    font-size: 1.25rem;
+}
+.fs-2xl {
+    font-size: calc(1.325rem + 0.9vw);
+}
+
+/* ---- shadows: v5 single-layer values (v6 utilities inline oklch) ---- */
+.shadow {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+.shadow-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+.shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+/* ---- components: radius / sizing parity ---- */
+.card {
+    --bs-card-border-radius: 0.375rem;
+}
+.btn {
+    --bs-btn-border-radius: 0.375rem;
+}
+.form-control {
+    --bs-control-border-radius: 0.375rem;
+    --bs-control-box-shadow: none;
+    /* v5 .form-select caret arrow (selects migrated to .form-control) */
+    --bs-control-select-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+select.form-control {
+    padding-inline-end: 2.25rem;
+}
+/* v5 inputs show the focus ring on :focus (v6 uses :focus-visible outline) */
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+.form-control:focus-visible {
+    outline: 0;
+}
+.badge {
+    --bs-badge-border-radius: 0.375rem;
+    --bs-badge-border-width: 0;
+    --bs-badge-padding-y: 0.35em;
+    --bs-badge-padding-x: 0.65em;
+    --bs-badge-font-weight: 700;
+    --bs-badge-color: #fff;
+    min-height: 0;
+}
+
+/* ---- nav: v5 navbar-brand + nav-link metrics ---- */
+.navbar {
+    --bs-navbar-brand-font-size: 1.25rem;
+    --bs-navbar-brand-padding-y: 0.3125rem;
+    --bs-navbar-brand-font-weight: 400;
+    --bs-navbar-brand-color: #000;
+    --bs-navbar-brand-hover-color: #000;
+}
+.nav-link {
+    border-radius: 0;
+}
+
+/* ---- v5 toggler metrics + icon (v6 rebuilt it from .btn-icon) ---- */
+.navbar-toggler {
+    padding: 0.25rem 0.75rem;
+    aspect-ratio: auto;
+    --bs-btn-border-radius: 0.375rem;
+    --bs-btn-border-color: rgba(0, 0, 0, 0.15);
+    --bs-btn-min-height: 0;
+    --bs-btn-font-size: 1.25rem;
+}
+.navbar-toggler-icon {
+    width: 1.5em;
+    height: 1.5em;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ---- .dropdown-menu -> .menu metrics ---- */
+.menu {
+    --bs-menu-border-radius: 0.375rem;
+    --bs-menu-box-shadow: none;
+    --bs-menu-padding-y: 0.5rem;
+    --bs-menu-padding-x: 0;
+    --bs-menu-font-size: 1rem;
+    --bs-menu-gap: 0;
+    --bs-menu-item-padding-x: 1rem;
+    --bs-menu-item-border-radius: 0;
+    transition: none;
+}
+
+/* ---- button variant parity (v5 .btn-* values) ---- */
+.btn-subtle {
+    /* v5 .btn-light */
+    --bs-btn-bg: #f8f9fa;
+    --bs-btn-color: #000;
+    --bs-btn-border-color: #f8f9fa;
+    --bs-btn-hover-bg: #d3d4d5;
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-border-color: #c6c7c8;
+    --bs-btn-active-bg: #c6c7c8;
+    --bs-btn-active-color: #000;
+    --bs-btn-active-border-color: #babbbc;
+}
+.theme-secondary {
+    /* v5 .btn-outline-secondary color/border (#6c757d) */
+    --bs-theme-fg: #6c757d;
+    --bs-theme-fg-emphasis: #6c757d;
+    --bs-theme-border: #6c757d;
+}
+.btn-solid.theme-danger {
+    /* v5 .btn-danger hover/active */
+    --bs-btn-hover-bg: #bb2d3b;
+    --bs-btn-hover-border-color: #b02a37;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #b02a37;
+    --bs-btn-active-border-color: #a52834;
+    --bs-btn-active-color: #fff;
+}
+.btn-outline.theme-danger {
+    /* v5 .btn-outline-danger */
+    --bs-btn-hover-bg: #dc3545;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: #dc3545;
+    --bs-btn-active-bg: #dc3545;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-border-color: #dc3545;
+}
+.btn-outline.theme-secondary {
+    /* v5 .btn-outline-secondary */
+    --bs-btn-hover-bg: #6c757d;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: #6c757d;
+    --bs-btn-active-bg: #6c757d;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-border-color: #6c757d;
+}
+.btn-outline.theme-inverse {
+    /* v5 .btn-outline-dark */
+    --bs-btn-hover-bg: #212529;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: #212529;
+    --bs-btn-active-bg: #212529;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-border-color: #212529;
+}
+.btn-outline.fg-white {
+    /* v5 .btn-outline-light (fg-white/border-white migration) */
+    --bs-btn-hover-bg: #f8f9fa;
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-border-color: #fff;
+    --bs-btn-active-bg: #f8f9fa;
+    --bs-btn-active-color: #000;
+    --bs-btn-active-border-color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

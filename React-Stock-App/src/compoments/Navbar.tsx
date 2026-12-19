@@ -13,7 +13,7 @@ export function Navbar() {
                     <div>
                         {/* title */}
                         <p className="flex gap-2 items-center">
-                            <h1 className="font-bold text-lg">StockPulse</h1>
+                            <span className="font-bold text-lg">StockPulse</span>
                             <span className="bg-indigo-100 text-indigo-700 text-xs px-1.5 py-0.5 rounded-lg">v1.0</span>
                         </p>
                         <p className="text-slate-500 text-sm">
